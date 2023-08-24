@@ -7,3 +7,5 @@
   * https://go.dev/blog/error-handling-and-go
 * Defer, Panic and Recover
   * https://go.dev/blog/defer-panic-and-recover
+* Structured Log
+  * https://go.dev/blog/slog
